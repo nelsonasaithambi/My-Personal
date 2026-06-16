@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "groww": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/nelsonasaithambi/billora-groww-mcp.git",
+        "billora-groww-mcp"
+      ]
+    }
+  }
+}
